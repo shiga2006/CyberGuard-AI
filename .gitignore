@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# Project Specific
+logs/attack_logs.csv
+sample_traffic.csv
+IDS_Project_Presentation.pptx
+make_ppt.py
+implementation_plan.md
+task.md
+
+# OS
+.DS_Store
+Thumbs.db
